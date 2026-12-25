@@ -1,0 +1,11 @@
+{
+  "contracts": [
+    {
+      "name": "VerandaCrew33af",
+      "args": {
+        "gd_": "${GOODDOLLAR}",
+        "publisher_": "${DEPLOYER}"
+      }
+    }
+  ]
+}
